@@ -74,3 +74,4 @@ schedule.every(5).minutes.do(monitor_application)
 
 while True:
     schedule.run_pending()
+    time.sleep(1)
